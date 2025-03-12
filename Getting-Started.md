@@ -17,7 +17,7 @@ Before installing Vaultify, ensure that your system meets the following minimum 
 ## Downloading Vaultify
 To get started, download the latest stable version of Vaultify from our official repository:
 
-- **GitHub Releases Page:** [[Vaultify on GitHub](https://github.com/Vault-Tek/Vaultify/releases)]
+- **GitHub Releases Page:** [[Stable Release Hub](https://github.com/Vault-Tek/Vaultify/releases)]
 
 Select the appropriate installer for your operating system and follow the installation instructions below.
 
