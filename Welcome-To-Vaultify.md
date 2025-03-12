@@ -3,15 +3,8 @@ Vaultify is a **locally hosted, zero-knowledge password manager** designed to pr
 ## Why Choose Vaultify?
 With the increasing prevalence of cyber threats, password security has never been more critical. Vaultify is engineered with **cutting-edge cryptographic technology** to protect against modern attack vectors, including brute-force attacks, credential stuffing, and even emerging quantum computing threats.
 
-## Table of Contents
-- [[Key Features](https://chatgpt.com/c/67d1f471-3d68-8004-b0b8-f8ce8aa3a6b7#key-features)](#key-features)
-- [[How Vaultify Works](https://chatgpt.com/c/67d1f471-3d68-8004-b0b8-f8ce8aa3a6b7#how-vaultify-works)](#how-vaultify-works)
-- [[Who is Vaultify For?](https://chatgpt.com/c/67d1f471-3d68-8004-b0b8-f8ce8aa3a6b7#who-is-vaultify-for)](#who-is-vaultify-for)
-- [[Supported Platforms](https://chatgpt.com/c/67d1f471-3d68-8004-b0b8-f8ce8aa3a6b7#supported-platforms)](#supported-platforms)
-- [[Open-Source & Community-Driven Development](https://chatgpt.com/c/67d1f471-3d68-8004-b0b8-f8ce8aa3a6b7#open-source--community-driven-development)](#open-source--community-driven-development)
-- [[Conclusion](https://chatgpt.com/c/67d1f471-3d68-8004-b0b8-f8ce8aa3a6b7#conclusion)](#conclusion)
-
 ## Key Features
+Vaultify offers a range of advanced security features to ensure that your data remains protected at all times:
 - **AES-256 Encryption** – Industry-standard, military-grade encryption secures all stored passwords.
 - **Local-Only Storage** – Vaultify does not sync data to external servers, ensuring full data ownership and privacy.
 - **Sequenced Data Packet Salting** – Unique, dynamically generated salts prevent pattern recognition and cryptanalysis.
