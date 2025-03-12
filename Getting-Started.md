@@ -17,7 +17,7 @@ Before installing Vaultify, ensure that your system meets the following minimum 
 ## Downloading Vaultify
 To get started, download the latest stable version of Vaultify from our official repository:
 
-- **GitHub Releases Page:** [[Vaultify on GitHub](https://github.com/your-repo/Vaultify/releases)](https://github.com/your-repo/Vaultify/releases)
+- **GitHub Releases Page:** [[Vaultify on GitHub](https://github.com/Vault-Tek/Vaultify/releases)]
 
 Select the appropriate installer for your operating system and follow the installation instructions below.
 
@@ -66,7 +66,7 @@ Once you have installed Vaultify, follow these steps to set up your first passwo
 Each time you open Vaultify, you will be required to enter your **Master Password** to access your vault. If hardware-based authentication is enabled, you may also be prompted to verify your identity using a security key (e.g., YubiKey) or biometric authentication.
 
 ## Troubleshooting Installation Issues
-If you encounter any issues during installation, refer to the [[Vaultify Troubleshooting Guide](https://github.com/your-repo/Vaultify/wiki/Troubleshooting)](https://github.com/your-repo/Vaultify/wiki/Troubleshooting) or contact our support team via GitHub.
+If you encounter any issues during installation, refer to the [[Vaultify Troubleshooting Guide](https://github.com/Vault-Tek/Vaultify/issues)] or contact our support team via GitHub.
 
 ---
 
