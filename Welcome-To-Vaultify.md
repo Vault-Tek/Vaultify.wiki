@@ -1,6 +1,3 @@
-# Introduction
-
-## Welcome to Vaultify
 Vaultify is a **locally hosted, zero-knowledge password manager** designed to provide **maximum security, privacy, and ease of use**. Unlike cloud-based alternatives, Vaultify ensures that **all your sensitive credentials remain securely encrypted and stored on your local device**, eliminating the risk of data breaches caused by centralized servers. Our **zero-knowledge architecture** guarantees that no entity, including Vaultify itself, has access to your stored data.
 
 ## Why Choose Vaultify?
