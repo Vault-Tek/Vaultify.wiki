@@ -35,7 +35,7 @@ Vaultify is compatible with the following operating systems:
 ## Open-Source & Community-Driven Development
 Vaultify is an **open-source project**, allowing the community to contribute, audit, and enhance its security measures. By fostering transparency, we ensure that Vaultify remains at the forefront of password security.
 
-- **GitHub Repository:** [[Vaultify on GitHub](https://github.com/your-repo/Vaultify)](https://github.com/your-repo/Vaultify)
+- **GitHub Repository:** [[Vaultify on GitHub](https://github.com/Vault-Tek/Vaultify)]
 - **Report a Security Issue:** We encourage responsible disclosure. Report security vulnerabilities through our secure contact channels.
 
 ## Conclusion
