@@ -37,8 +37,8 @@ Vaultify is designed to be more than just a password manager—it’s a **compre
 ---
 
 ## **Getting Started with Vaultify**  
-🔹 **New to Vaultify?** Check out the **[[Installation Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** to learn how to set up Vaultify on your device.  
-🔹 **Need help?** Visit our **[[Troubleshooting](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Troubleshooting)** page for common issues and solutions.  
-🔹 **Want to contribute?** Read our **[[Contributing Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Contributing)** for details on how to improve Vaultify.  
+🔹 **New to Vaultify?** Check out the **[Installation Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** to learn how to set up Vaultify on your device.  
+🔹 **Need help?** Visit our **[Troubleshooting](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Troubleshooting)** page for common issues and solutions.  
+🔹 **Want to contribute?** Read our **[Contributing Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Contributing)** for details on how to improve Vaultify.  
 
 📌 **Join the discussion and share feedback on GitHub!**
