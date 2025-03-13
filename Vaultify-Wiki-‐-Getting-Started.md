@@ -1,7 +1,7 @@
 ## **Welcome to Vaultify!**  
 Vaultify is a **local-first password manager** designed for **maximum security, privacy, and performance**. This guide will walk you through the **initial setup**, **creating your first vault**, and **managing your passwords securely**.  
 
-If you haven’t installed Vaultify yet, follow the **[[Installation Guide](https://chatgpt.com/c/link-to-installation-guide)](link-to-installation-guide)** before proceeding.  
+If you haven’t installed Vaultify yet, follow the **[Installation Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** before proceeding.  
 
 ---
 
@@ -129,9 +129,9 @@ Vaultify offers several customization options to match your preferences.
 ---
 
 ## **Next Steps**  
-🔹 **[[Features](https://chatgpt.com/c/link-to-features-page)](link-to-features-page)** – Explore Vaultify’s powerful features.  
-🔹 **[[Security](https://chatgpt.com/c/link-to-security-page)](link-to-security-page)** – Learn how Vaultify protects your data.  
-🔹 **[[Customization](https://chatgpt.com/c/link-to-customization-page)](link-to-customization-page)** – Personalize the UI and settings.  
-🔹 **[[Troubleshooting](https://chatgpt.com/c/link-to-troubleshooting-guide)](link-to-troubleshooting-guide)** – Get help for common issues.  
+🔹 **[Features](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Features)** – Explore Vaultify’s powerful features.  
+🔹 **[Security](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Security)** – Learn how Vaultify protects your data.  
+🔹 **[Customization](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Customization)** – Personalize the UI and settings.  
+🔹 **[Troubleshooting](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Troubleshooting)** – Get help for common issues.  
 
-📌 **Have questions?** Check the **[[FAQ](https://chatgpt.com/c/link-to-faq-page)](link-to-faq-page)** or open an issue on **GitHub**.
+📌 **Have questions?** Check the **[FAQ](https://github.com/Vault-Tek/Vaultify/issues)** or open an issue on **GitHub**.
