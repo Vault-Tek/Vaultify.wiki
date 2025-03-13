@@ -17,7 +17,7 @@ If you find a bug, please open an issue on the [GitHub Issues page](https://gith
 - Your **OS, browser, and Vaultify version**.  
 
 ### 🌟 **1.2 Requesting Features**  
-Have an idea for a new feature? Submit a feature request by opening a [[GitHub Issue](https://github.com/your-repo/issues)](https://github.com/your-repo/issues).  
+Have an idea for a new feature? Submit a feature request by opening a [GitHub Issue](https://github.com/Vault-Tek/Vaultify/issues).  
 **Include:**  
 - A **clear explanation** of the feature.  
 - Why it would be beneficial.  
