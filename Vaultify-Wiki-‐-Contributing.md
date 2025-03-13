@@ -8,7 +8,7 @@ This guide outlines the best practices for contributing to Vaultify, ensuring sm
 ## **1. How to Contribute**  
 
 ### 🛠 **1.1 Reporting Bugs**  
-If you find a bug, please open an issue on the [[GitHub Issues page](https://github.com/your-repo/issues)](https://github.com/your-repo/issues).  
+If you find a bug, please open an issue on the [GitHub Issues page](https://github.com/Vault-Tek/Vaultify/issues).  
 **When reporting a bug, include:**  
 - A **detailed description** of the issue.  
 - **Steps to reproduce** the problem.  
@@ -96,6 +96,6 @@ By contributing to Vaultify, you agree to follow our **Code of Conduct**, which 
 
 ## **5. Getting Help**  
 If you need guidance:  
-📌 Check the **[[Issues Page](https://github.com/your-repo/issues)](https://github.com/your-repo/issues)**.  
+📌 Check the **[Issues Page](https://github.com/Vault-Tek/Vaultify/issues)**.  
 📌 Join the **community discussions** (Discord, Forums, etc.).  
 📌 Contact project maintainers via GitHub.
