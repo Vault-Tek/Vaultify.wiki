@@ -15,7 +15,7 @@ If you encounter issues while using Vaultify, this guide provides solutions to c
   node -v
   npm -v
   ```
-- If not installed, download and install Node.js from [[nodejs.org](https://nodejs.org/)](https://nodejs.org/).  
+- If not installed, download and install Node.js from [nodejs.org](https://nodejs.org/en/download).  
 
 ### 🔹 **"Permission denied" when installing dependencies**  
 **Possible Cause:**  
