@@ -53,7 +53,7 @@ pip3 install cryptography bcrypt
 The easiest way to install Vaultify is by cloning the repository from GitHub:  
 
 ```bash
-git clone https://github.com/yourusername/vaultify.git
+git clone https://github.com/Vault-Tek/Vaultify.git
 cd vaultify
 ```
 
@@ -70,7 +70,7 @@ python vaultify.py
 ### **2. Running as a Standalone Executable (Pre-Built Binary)**  
 For users who don’t want to install dependencies manually, a **pre-built executable** is available.  
 
-1. Download the latest release from the **[[Releases Page](https://chatgpt.com/c/link-to-releases-page)](link-to-releases-page)**.  
+1. Download the latest release from the **[Releases Page](https://github.com/Vault-Tek/Vaultify/releases)**.  
 2. Extract the downloaded ZIP file.  
 3. Run the Vaultify executable:  
    - **Windows**: Double-click `vaultify.exe`  
@@ -83,7 +83,7 @@ For users who don’t want to install dependencies manually, a **pre-built execu
 If you prefer a containerized setup, you can run Vaultify using Docker.  
 
 1. Install Docker if you haven’t already:  
-   - **Windows/macOS**: Download from [[Docker’s website](https://www.docker.com/get-started)](https://www.docker.com/get-started).  
+   - **Windows/macOS**: Download from [Docker’s website](https://vaultify.pages.dev/).  
    - **Linux**:  
      ```bash
      sudo apt install docker.io
@@ -96,7 +96,7 @@ If you prefer a containerized setup, you can run Vaultify using Docker.
 
 3. Run the container:  
    ```bash
-   docker run -d --name vaultify -p 8080:8080 yourusername/vaultify
+   docker run -d --name vaultify -p 8080:8080 Vault-Tek/vaultify
    ```
 
 Vaultify will now be accessible at `http://localhost:8080`.  
@@ -138,8 +138,8 @@ docker rmi yourusername/vaultify
 ---
 
 ## **Next Steps**  
-🔹 **[[Getting Started](https://chatgpt.com/c/link-to-getting-started-guide)](link-to-getting-started-guide)** – Learn how to use Vaultify effectively.  
-🔹 **[[Customization](https://chatgpt.com/c/link-to-customization-page)](link-to-customization-page)** – Modify UI, themes, and keyboard lighting.  
-🔹 **[[Security Features](https://chatgpt.com/c/link-to-security-page)](link-to-security-page)** – Understand Vaultify’s encryption and authentication mechanisms.  
+🔹 **[Getting Started](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Getting-Started)** – Learn how to use Vaultify effectively.  
+🔹 **[Customization](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Customization)** – Modify UI, themes, and keyboard lighting.  
+🔹 **[Security Features](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Security)** – Understand Vaultify’s encryption and authentication mechanisms.  
 
 📌 **Need help?** Visit our **[[Troubleshooting](https://chatgpt.com/c/link-to-troubleshooting-page)](link-to-troubleshooting-page)** or open an issue on **GitHub**.
