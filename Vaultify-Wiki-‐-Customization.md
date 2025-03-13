@@ -137,4 +137,4 @@ Vaultify offers extensive **customization options**, allowing users to tailor th
 ✅ **Organized Categories & Tagging System**  
 ✅ **Backup & Recovery Tools**  
 
-For additional guidance, check the **[[Getting Started](https://chatgpt.com/c/link-to-getting-started)](link-to-getting-started)** page or explore **[[Advanced Settings](https://chatgpt.com/c/link-to-advanced-settings)](link-to-advanced-settings)**.
+For additional guidance, check the **[Getting Started](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Getting-Started)** page
