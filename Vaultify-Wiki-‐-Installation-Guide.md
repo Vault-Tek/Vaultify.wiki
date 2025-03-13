@@ -142,4 +142,4 @@ docker rmi yourusername/vaultify
 🔹 **[Customization](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Customization)** – Modify UI, themes, and keyboard lighting.  
 🔹 **[Security Features](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Security)** – Understand Vaultify’s encryption and authentication mechanisms.  
 
-📌 **Need help?** Visit our **[[Troubleshooting](https://chatgpt.com/c/link-to-troubleshooting-page)](link-to-troubleshooting-page)** or open an issue on **GitHub**.
+📌 **Need help?** Visit our **[Troubleshooting](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Troubleshooting)** or open an issue on **GitHub**.
