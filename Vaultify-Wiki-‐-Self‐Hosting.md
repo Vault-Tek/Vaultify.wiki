@@ -234,5 +234,5 @@ Self-hosting Vaultify gives you **full control over your password security**, en
 ✅ **Customizable Setup** – Use **Node.js, Docker, or Nginx** for tailored hosting.  
 
 For further details, visit:  
-📌 **[[Installation Guide](https://chatgpt.com/c/link-to-installation)](link-to-installation)**  
-📌 **[[Security Best Practices](https://chatgpt.com/c/link-to-security)](link-to-security)**
+📌 **[Installation Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)**  
+📌 **[Security Best Practices](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Security)**
