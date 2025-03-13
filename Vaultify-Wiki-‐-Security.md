@@ -127,9 +127,8 @@ With Vaultify, **your data is truly yours**, protected by the strongest security
 ---
 
 ## **Next Steps**  
-🔹 **[[Installation Guide](https://chatgpt.com/c/link-to-installation-guide)](link-to-installation-guide)** – Securely install Vaultify on your system.  
-🔹 **[[Getting Started](https://chatgpt.com/c/link-to-getting-started)](link-to-getting-started)** – Set up your vault and configure security settings.  
-🔹 **[[Features](https://chatgpt.com/c/link-to-features-page)](link-to-features-page)** – Explore Vaultify’s full range of functionalities.  
-🔹 **[[Advanced Security Settings](https://chatgpt.com/c/link-to-advanced-security)](link-to-advanced-security)** – Learn how to further enhance your vault’s protection.  
+🔹 **[Installation Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** – Securely install Vaultify on your system.  
+🔹 **[Getting Started](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Getting-Started)** – Set up your vault and configure security settings.  
+🔹 **[Features](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Features)** – Explore Vaultify’s full range of functionalities.    
 
-📌 **Need help?** Check the **[[FAQ](https://chatgpt.com/c/link-to-faq-page)](link-to-faq-page)** or join the **community discussions** on GitHub.  
+📌 **Need help?** Check the **[FAQ](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Frequently-Asked-Questions-(FAQ))** or join the **community discussions** on GitHub.  
