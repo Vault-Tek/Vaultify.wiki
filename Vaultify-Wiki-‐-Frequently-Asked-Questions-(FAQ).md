@@ -1,5 +1,5 @@
 ## **Overview**  
-This FAQ addresses common questions about Vaultify, covering **installation, security, customization, self-hosting, troubleshooting, and contributing**. If you don’t find your question here, feel free to check the [[Issues Page](https://github.com/your-repo/issues)](https://github.com/your-repo/issues) or ask in the community forums.  
+This FAQ addresses common questions about Vaultify, covering **installation, security, customization, self-hosting, troubleshooting, and contributing**. If you don’t find your question here, feel free to check the [Issues Page](https://github.com/Vault-Tek/Vaultify/issues) or ask in the community forums.  
 
 ---
 
@@ -29,7 +29,7 @@ No. Since Vaultify is **locally hosted**, it works entirely offline unless you'r
 ## **2. Installation & Setup**  
 
 ### 🔹 **How do I install Vaultify?**  
-Follow the **[[Installation Guide](https://github.com/your-repo/wiki/installation)](https://github.com/your-repo/wiki/installation)** for detailed steps on setting up Vaultify on your system.  
+Follow the **[Installation Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** for detailed steps on setting up Vaultify on your system.  
 
 ### 🔹 **Do I need to install a database for Vaultify?**  
 Vaultify supports multiple storage methods:  
@@ -96,7 +96,7 @@ Yes! Vaultify is designed for self-hosting. You can deploy it on:
 ✅ **Cloud services (AWS, DigitalOcean, etc.)**  
 ✅ **Docker containers**  
 
-Follow the **[[Self-Hosting Guide](https://github.com/your-repo/wiki/self-hosting)](https://github.com/your-repo/wiki/self-hosting)** for setup instructions.  
+Follow the **[Self-Hosting Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Self%E2%80%90Hosting)** for setup instructions.  
 
 ### 🔹 **How do I set up Vaultify with a domain name (e.g., `vaultify.mydomain.com`)?**  
 You need to configure a **reverse proxy (Nginx or Apache)** and update your domain’s DNS settings.  
@@ -122,7 +122,7 @@ Common issues include:
 - Database connection errors  
 - Port conflicts  
 
-Refer to the **[[Troubleshooting Guide](https://github.com/your-repo/wiki/troubleshooting)](https://github.com/your-repo/wiki/troubleshooting)** for more solutions.  
+Refer to the **[Troubleshooting Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Troubleshooting)** for more solutions.  
 
 ### 🔹 **Why is my Vaultify instance slow?**  
 Possible reasons:  
@@ -142,7 +142,7 @@ You can contribute by:
 - Suggesting features  
 - Submitting code improvements  
 
-See the **[[Contributing Guide](https://github.com/your-repo/wiki/contributing)](https://github.com/your-repo/wiki/contributing)** for details.  
+See the **[Contributing Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Contributing)** for details.  
 
 ### 🔹 **Do I need to be a developer to contribute?**  
 No! You can help by improving documentation, reporting issues, or testing new features.  
