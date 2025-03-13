@@ -116,9 +116,9 @@ Vaultify is built for **privacy-conscious users, cybersecurity professionals, an
 ---
 
 ## **Next Steps**  
-🔹 **[[Installation Guide](https://chatgpt.com/c/link-to-installation-guide)](link-to-installation-guide)** – Set up Vaultify on your device.  
-🔹 **[[Getting Started](https://chatgpt.com/c/link-to-getting-started)](link-to-getting-started)** – Learn how to create and secure your vault.  
-🔹 **[[Security Overview](https://chatgpt.com/c/link-to-security-page)](link-to-security-page)** – Dive deeper into Vaultify’s encryption model.  
-🔹 **[[Customization Guide](https://chatgpt.com/c/link-to-customization-page)](link-to-customization-page)** – Personalize your Vaultify experience.  
+🔹 **[Installation Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** – Set up Vaultify on your device.  
+🔹 **[Getting Started](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Getting-Started)** – Learn how to create and secure your vault.  
+🔹 **[Security Overview](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Security)** – Dive deeper into Vaultify’s encryption model.  
+🔹 **[Customization Guide](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Customization)** – Personalize your Vaultify experience.  
 
-📌 **Have questions?** Check the **[[FAQ](https://chatgpt.com/c/link-to-faq-page)](link-to-faq-page)** or open an issue on **GitHub**.
+📌 **Have questions?** Check the **[FAQ](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Frequently-Asked-Questions-(FAQ))** or open an issue on **GitHub**.
