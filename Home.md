@@ -8,15 +8,15 @@ With **zero third-party dependencies, optimized cryptographic execution, and a f
 ---
 
 ## **Table of Contents**  
-🔹 **[[Installation](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** – Step-by-step guide to setting up Vaultify.  
-🔹 **[[Getting Started](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Getting-Started)** – Learn how to use Vaultify efficiently.  
-🔹 **[[Features](https://chatgpt.com/c/link-to-features-page)](link-to-features-page)** – Detailed breakdown of Vaultify’s core functionality.  
-🔹 **[[Security](https://chatgpt.com/c/link-to-security-page)](link-to-security-page)** – How Vaultify ensures the highest level of protection.  
-🔹 **[[Customization](https://chatgpt.com/c/link-to-customization-page)](link-to-customization-page)** – Adjust themes, keyboard lighting, and UI settings.  
-🔹 **[[Self-Hosting](https://chatgpt.com/c/link-to-self-hosting-guide)](link-to-self-hosting-guide)** – Running Vaultify on your own infrastructure.  
-🔹 **[[Troubleshooting](https://chatgpt.com/c/link-to-troubleshooting-guide)](link-to-troubleshooting-guide)** – Solutions for common issues.  
-🔹 **[[Contributing](https://chatgpt.com/c/link-to-contributing-guide)](link-to-contributing-guide)** – How to contribute to the Vaultify project.  
-🔹 **[[FAQ](https://chatgpt.com/c/link-to-faq-page)](link-to-faq-page)** – Answers to frequently asked questions.  
+🔹 **[[Installation](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** 
+🔹 **[[Getting Started](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Getting-Started)**  
+🔹 **[[Features](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Features)** 
+🔹 **[[Security](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Security)** 
+🔹 **[[Customization](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Customization)** 
+🔹 **[[Self-Hosting](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Self%E2%80%90Hosting)**  
+🔹 **[[Troubleshooting](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Troubleshooting)** 
+🔹 **[[Contributing](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Contributing)** 
+🔹 **[[FAQ](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Frequently-Asked-Questions-(FAQ))**
 
 ---
 
