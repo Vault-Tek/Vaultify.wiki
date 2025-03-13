@@ -8,8 +8,8 @@ With **zero third-party dependencies, optimized cryptographic execution, and a f
 ---
 
 ## **Table of Contents**  
-🔹 **[[Installation](https://chatgpt.com/c/link-to-installation-guide)](link-to-installation-guide)** – Step-by-step guide to setting up Vaultify.  
-🔹 **[[Getting Started](https://chatgpt.com/c/link-to-getting-started-guide)](link-to-getting-started-guide)** – Learn how to use Vaultify efficiently.  
+🔹 **[[Installation](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Installation-Guide)** – Step-by-step guide to setting up Vaultify.  
+🔹 **[[Getting Started](https://github.com/Vault-Tek/Vaultify/wiki/Vaultify-Wiki-%E2%80%90-Getting-Started)** – Learn how to use Vaultify efficiently.  
 🔹 **[[Features](https://chatgpt.com/c/link-to-features-page)](link-to-features-page)** – Detailed breakdown of Vaultify’s core functionality.  
 🔹 **[[Security](https://chatgpt.com/c/link-to-security-page)](link-to-security-page)** – How Vaultify ensures the highest level of protection.  
 🔹 **[[Customization](https://chatgpt.com/c/link-to-customization-page)](link-to-customization-page)** – Adjust themes, keyboard lighting, and UI settings.  
